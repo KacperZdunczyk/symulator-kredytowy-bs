@@ -1,0 +1,13 @@
+.env
+.env.*
+**/.env*
+.neon
+.neon/
+node_modules/
+dist/
+__pycache__/
+*.db
+*.sqlite*
+.venv/
+.agents/
+.codex/

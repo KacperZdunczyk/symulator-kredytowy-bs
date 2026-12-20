@@ -1,0 +1,14 @@
+**
+!Dockerfile
+!requirements.txt
+!frontend/
+!frontend/**
+!backend/
+!backend/**
+**/.env*
+**/.neon*
+**/node_modules/
+**/__pycache__/
+**/*.db
+**/*.sqlite*
+**/dist/
